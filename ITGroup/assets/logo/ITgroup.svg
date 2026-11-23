@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="129.12964mm"
+   height="49.372456mm"
+   viewBox="0 0 129.12964 49.372456"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#999999"
+     borderopacity="1"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="129.12964"
+       height="49.372456"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-35.498864,-112.41459)">
+    <text
+       xml:space="preserve"
+       style="font-weight:bold;font-size:34.1728px;line-height:5.6;font-family:Arial;-inkscape-font-specification:'Arial Bold';letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;fill:#ff0000;fill-opacity:0.968912;stroke:#5e5e5e;stroke-width:1.43508;stroke-linecap:round;stroke-dasharray:none;paint-order:fill markers stroke"
+       x="68.883759"
+       y="171.42227"
+       id="text2"
+       transform="scale(1.1149218,0.89692392)"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         style="fill:#00ff00;stroke-width:1.43508;stroke-dasharray:none"
+         x="68.883759"
+         y="171.42227"><tspan
+           style="fill:#ff0000;stroke-width:1.43508"
+           id="tspan5">I</tspan><tspan
+           style="fill:#00ffff;stroke-width:1.43508"
+           id="tspan4">T</tspan><tspan
+           style="font-size:17.0864px;fill:#00ff00;stroke-width:1.43508;stroke-dasharray:none"
+           id="tspan3">group</tspan></tspan></text>
+    <path
+       id="path2"
+       style="fill:#0000ff;fill-opacity:0.968912;stroke:#5e5e5e;stroke-width:0;stroke-linecap:round;paint-order:fill markers stroke"
+       d="m 81.179618,158.99597 c -12.060416,6.26634 -29.666146,1.62838 -39.40361,-10.38028 -9.737464,-12.00865 -7.950002,-26.87846 4.000543,-33.28031 11.950545,-6.40184 29.576444,-1.93166 39.44875,10.00477 9.872306,11.93642 -63.928918,-1.70262 -3.555432,33.39319"
+       sodipodi:nodetypes="csssc" />
+  </g>
+</svg>

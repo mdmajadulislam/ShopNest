@@ -1,0 +1,57 @@
+ITgroup is a dedicated IT and Software Company helping businesses stay productive. 
+From daily technical support to complete software solutions, our team delivers
+fast reliable service with a personal touch.
+We believe technology should work for you - not slow you down.
+
+
+
+
+const sheetName = 'Sheet1' // আপনার শিটের নাম যদি ভিন্ন হয়, তবে পরিবর্তন করুন
+const scriptProp = PropertiesService.getScriptProperties()
+
+function intialSetup () {
+  const activeSpreadsheet = SpreadsheetApp.getActiveSpreadsheet()
+  scriptProp.setProperty('key', activeSpreadsheet.getId())
+}
+
+function doPost (e) {
+  const lock = LockService.getScriptLock()
+  lock.tryLock(10000)
+
+  try {
+    const doc = SpreadsheetApp.openById(scriptProp.getProperty('key'))
+    const sheet = doc.getSheetByName(sheetName)
+
+    const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0]
+    const nextRow = sheet.getLastRow() + 1
+
+    const newRow = headers.map(function(header) {
+      return header === 'Date' ? new Date() : e.parameter[header]
+    })
+
+    sheet.getRange(nextRow, 1, 1, newRow.length).setValues([newRow])
+
+    return ContentService
+      .createTextOutput(JSON.stringify({ 'result': 'success', 'row': nextRow }))
+      .setMimeType(ContentService.MimeType.JSON)
+  }
+
+  catch (e) {
+    return ContentService
+      .createTextOutput(JSON.stringify({ 'result': 'error', 'error': e }))
+      .setMimeType(ContentService.MimeType.JSON)
+  }
+
+  finally {
+    lock.releaseLock()
+  }
+}
+
+
+
+
+
+
+
+
+https://script.google.com/macros/s/AKfycbxUUlgOnJo7gKRytUz-O4aBFzIUfw-5mc6F5Agj826QUOcg8Z29FkpzPc0O1ADt2gpp/exec

@@ -1,0 +1,37 @@
+// বাটন এবং সেকশনের ম্যাপিং
+const navMap = [
+  { btn: navBtn.homeBtn, target: section.heroSection },
+  { btn: navBtn.menuBtn, target: section.menuSection },
+  { btn: navBtn.aboutBtn, target: section.aboutSection },
+  { btn: navBtn.gelleryBtn, target: section.gellerySection },
+  { btn: navBtn.reviewBtn, target: section.reviewSection },
+  { btn: navBtn.contactBtn, target: section.contactSection }
+];
+
+// সব সেকশন হাইড করে শুধু নির্দিষ্ট সেকশন দেখানোর ফাংশন
+function showSection(targetSection) {
+  // ১. প্রথমে সবগুলো সেকশন display: none করে দিন
+  Object.values(section).forEach(sec => {
+    if (sec) {
+      sec.style.display = "none";
+    }
+  });
+
+  // ২. শুধুমাত্র যে সেকশনটি দরকার সেটি শো করুন
+  if (targetSection) {
+    targetSection.style.display = "block"; // আপনার সেকশন flex বা grid হলে এখানে "flex" বা "grid" লিখবেন
+  }
+}
+
+// পেজ প্রথমবার লোড হলে শুধু Home (heroSection) দেখাবে, বাকিগুলো হাইড থাকবে
+showSection(section.heroSection);
+
+// প্রতিটি বাটনে ক্লিক ইভেন্ট যুক্ত করা
+navMap.forEach(item => {
+  if (item.btn && item.target) {
+    item.btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      showSection(item.target);
+    });
+  }
+});

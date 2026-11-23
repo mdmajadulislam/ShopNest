@@ -1,0 +1,52 @@
+const sheetName = 'ITgroup Form' // আপনার গুগল শিটের নিচের ট্যাবের নাম
+
+function doPost (e) {
+  const lock = LockService.getScriptLock()
+  lock.tryLock(10000)
+
+  try {
+    const doc = SpreadsheetApp.getActiveSpreadsheet()
+    const sheet = doc.getSheetByName(sheetName)
+
+    const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0]
+    const lastRow = sheet.getLastRow()
+    const nextRow = lastRow + 1
+
+    // অটোমেটিক আইডি (Id) জেনারেশন
+    let nextId = 1;
+    if (lastRow > 1) {
+      const lastId = sheet.getRange(lastRow, 1).getValue();
+      if (!isNaN(lastId) && lastId !== '') {
+        nextId = Number(lastId) + 1;
+      }
+    }
+
+    const newRow = headers.map(function(header) {
+      if (header === 'Id') return nextId; 
+      return e.parameter[header] !== undefined ? e.parameter[header] : '';
+    })
+
+    sheet.getRange(nextRow, 1, 1, newRow.length).setValues([newRow])
+
+    return ContentService
+      .createTextOutput(JSON.stringify({ 'result': 'success', 'row': nextRow }))
+      .setMimeType(ContentService.MimeType.JSON)
+  }
+  catch (e) {
+    return ContentService
+      .createTextOutput(JSON.stringify({ 'result': 'error', 'error': e.toString() }))
+      .setMimeType(ContentService.MimeType.JSON)
+  }
+  finally {
+    lock.releaseLock()
+  }
+}
+
+
+
+
+
+
+
+//email
+VCCF4n2QWiE24A9qA

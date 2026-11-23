@@ -386,10 +386,10 @@ h2 span{
 
 /*--------------- phoneNumber --------------------*/
 .form-box #form .box #phoneNumber{
-    padding-left: 4.7rem; /*-- other input ---*/ 
+    padding-left: 4.5rem; /*-- other input ---*/ 
 }
 .form-box #form .box .phone-icons{
-    margin-left:  -5.6rem;
+    margin-left:  -5.4rem;
 }
 /*--------- select country code -------------*/
 .form-box #form .box select{

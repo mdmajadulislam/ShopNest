@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="../css/header.css">
+        <title>ShopNest Video</title>
+</head>
+<body>
+    <header class="header">
+      <nav class="nav">
+        <!---------------- logo box --------------------------->
+        <div class="logo-box">
+          <a href="./home.html"><img src="../assets/icons/shopNestlogo.png" alt="website-logo"></a>
+        </div>
+
+        <!----------------- search box -------------------------->
+        <div class="search-box">
+            <button id="searchIconBtn" type="button"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button id="removeIconBtn" type="button"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <!------------- input box -------------------------->
+            <div class="input-box">
+              <input type="search" id="searchInput" placeholder="search products..." autocomplete="none">
+              <button id="searchBtn">search</button>
+            </div>
+        </div>
+        <!-------------------- menu box ---------------------------------->
+        <div class="menu-box">
+          <button id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+
+      </nav>
+        <!----------------------- searchbox -------------*/-->
+      <div class="SuggestionContiner">
+        <!------------------------ search Itmes ------------------------------>
+        <ul id="suggestionBox" class="suggestion-box"></ul>
+      </div>
+    </header>
+
+    <!--------------------- menu continer ------------------------------>
+    <div class="menu-contier" id="menuContiner">
+      <div id="menu">
+        <div class="menu-group">
+          <button><a href="">Home</a></button>
+          <button><a href="../ITGroup/index.html">About</a></button>
+        </div>
+      </div>
+    </div>
+
+
+</body>
+</html>

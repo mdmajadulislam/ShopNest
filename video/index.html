@@ -1,17 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="stylesheet" href="../css/header.css">
-        <title>ShopNest Video</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="shortcut icon" href="/assets/icons/shopNesticons2.svg" type="image/svg">
+  <link rel="stylesheet" href="../css/header.css">
+  <link rel="stylesheet" href="./style.css">
+  <title>ShopNest</title>
 </head>
 <body>
     <header class="header">
       <nav class="nav">
         <!---------------- logo box --------------------------->
         <div class="logo-box">
-          <a href="./home.html"><img src="../assets/icons/shopNestlogo.png" alt="website-logo"></a>
+          <a href="#"><img src="../assets/icons/shopNestlogo.png" alt="website-logo"></a>
         </div>
 
         <!----------------- search box -------------------------->
@@ -31,7 +34,7 @@
         </div>
 
       </nav>
-        <!----------------------- searchbox -------------*/-->
+      <!----------------------- searchbox -------------*/-->
       <div class="SuggestionContiner">
         <!------------------------ search Itmes ------------------------------>
         <ul id="suggestionBox" class="suggestion-box"></ul>
@@ -44,10 +47,18 @@
         <div class="menu-group">
           <button><a href="">Home</a></button>
           <button><a href="../ITGroup/index.html">About</a></button>
+          <button><a href="../video/index.html">Video</a></button>
         </div>
       </div>
     </div>
 
-
+  <!-------------------------------------------------------->
+  <main class="main">
+    <div class="video-continer">
+      
+    </div>      
+  </main>
 </body>
+<script src="../js/components/header.js"></script>
+<script type="module" src="./app.js"></script>
 </html>

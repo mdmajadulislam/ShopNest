@@ -50,7 +50,7 @@ export const videoData = [
         "../assets/video/video48.mp4"
 ];
 
-
+///*ad => 	Epic link && Pleasant link*/
 function videoContiner(video){
         return(
              `<div class="video-box">

@@ -3,9 +3,10 @@
 }
 
 *{
-        margin: 0;
-        padding: 0;
-        box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body{
@@ -54,11 +55,21 @@ body{
     font-size: 20px;
     text-align: center;
     text-decoration: none;
+    cursor: pointer;
 }
 #menu .menu-group a:hover, #menu .nav-menu a:hover{
     color: blue;
 }
-
+.nav-menu button{
+    background: transparent;
+    border: none;
+    outline: none;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
 /*-----search section ------*/
 .search-section{
     display: none;
@@ -176,6 +187,9 @@ video{
     flex-direction: column;
     gap: 20px;
     z-index: 10;
+    background:rgba(0, 0, 0, 0.5);
+    padding: 10px 2px;
+    border-radius: 10px;
 }
 
 .video-info button{
@@ -186,4 +200,10 @@ video{
     color: white;
     font-weight: bold;
     font-size: 20px;
+    cursor: pointer;
 }
+.video-info button:hover{
+    color: blue;
+    cursor: pointer;
+}
+

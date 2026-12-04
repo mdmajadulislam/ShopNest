@@ -30,6 +30,24 @@ export const videoData = [
         "../assets/video/video28.mp4",
         "../assets/video/video29.mp4",
         "../assets/video/video30.mp4",
+        "../assets/video/video31.mp4",
+        "../assets/video/video32.mp4",
+        "../assets/video/video33.mp4",
+        "../assets/video/video34.mp4",
+        "../assets/video/video35.mp4",
+        "../assets/video/video36.mp4",
+        "../assets/video/video37.mp4",
+        "../assets/video/video38.mp4",
+        "../assets/video/video39.mp4",
+        "../assets/video/video40.mp4",
+        "../assets/video/video41.mp4",
+        "../assets/video/video42.mp4",
+        "../assets/video/video43.mp4",
+        "../assets/video/video44.mp4",
+        "../assets/video/video45.mp4",
+        "../assets/video/video46.mp4",
+        "../assets/video/video47.mp4",
+        "../assets/video/video48.mp4"
 ];
 
 ///*ad => 	Epic link && Pleasant link*/

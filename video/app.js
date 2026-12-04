@@ -10,6 +10,17 @@ export const videoData = [
         "../assets/video/video8.mp4",
         "../assets/video/video9.mp4",
         "../assets/video/video10.mp4",
+        
+        "../assets/video/video11.mp4",
+        "../assets/video/video12.mp4",
+        "../assets/video/video13.mp4",
+        "../assets/video/video14.mp4",
+        "../assets/video/video15.mp4",
+        "../assets/video/video16.mp4",
+        "../assets/video/video17.mp4",
+        "../assets/video/video18.mp4",
+        "../assets/video/video19.mp4",
+        "../assets/video/video20.mp4",
 ];
 
 ///*ad => 	Epic link && Pleasant link*/
